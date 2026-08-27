@@ -1,0 +1,1 @@
+Automatically earn money from home charging
