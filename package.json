@@ -13,5 +13,8 @@
     "eslint": "^8.57.1",
     "eslint-config-athom": "^4.0.1",
     "typescript": "npm:@typescript/typescript6@^6.0.2"
+  },
+  "dependencies": {
+    "source-map-support": "^0.5.21"
   }
 }
